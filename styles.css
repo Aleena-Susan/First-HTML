@@ -1,0 +1,55 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+:root{
+    --color-primary:#3B82F6;
+    --color-text:#1F2937;
+}
+body{
+    font-family: "Playwrite NO", cursive;
+}
+h1{
+    margin-bottom: 20px;
+
+}
+.sub-text{
+    text-decoration:underline;
+    font-style:italic;
+    text-align: center;
+    color:olive;
+}
+#main-para{
+    line-height:1.7;
+    font-size:medium;
+}
+h2{
+    font-family: "Roboto", sans-serif;
+}
+ul li{
+    margin-left: 20px;
+    text-decoration: underline;
+
+}
+ol li{
+    margin-left: 20px;
+    text-decoration: underline;
+    
+}
+img{
+    border-radius: 40px;
+}
+nav ul{
+    display: flex;
+    flex-direction:row;
+    gap:40px;
+    list-style: none;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:var(--color-text);
+
+
+}
